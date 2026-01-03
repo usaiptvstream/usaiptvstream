@@ -1,16 +1,45 @@
-## Hi there 👋
+# 🇺🇸 USA IPTV Stream
 
-<!--
-**usaiptvstream/usaiptvstream** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to **USA IPTV Stream** — your go-to platform for reliable streaming of IPTV channels and multimedia content from the United States. This repository contains the official documentation and source for the **usaiptvstream.com** website.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 About
+
+**USA IPTV Stream** provides users with an intuitive and seamless streaming experience for live TV, movies, sports, and more. The platform is designed to be fast, user-friendly, and accessible on all major devices.
+
+Website: https://usaiptvstream.com/
+
+---
+
+## 🚀 Features
+
+✅ Live IPTV channels from the USA  
+✅ Fast and responsive user interface  
+✅ Supported on mobile, tablet, desktop  
+✅ Minimal buffering  
+✅ Optimized for performance  
+✅ Easy navigation and search  
+
+---
+
+## 🧱 Technologies
+
+This project uses:
+
+- HTML5
+- CSS3 / SASS
+- JavaScript (ES6+)
+- Responsive design
+- Optional backend (Node.js / PHP / API support)
+
+---
+
+## 🛠 Installation
+
+> Use this repo as a starting point for your own IPTV streaming frontend.
+
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/usaiptvstream.git
+   cd usaiptvstream
